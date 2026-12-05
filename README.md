@@ -1,5 +1,16 @@
 # Dashboard de Gestão de Operações
 
+## Visão executiva do projeto
+
+![Dashboard de Gestão Operacional](./previa_dashboard.png)
+
+### Materiais disponíveis
+
+- [Dashboard automatizado em Excel](./Dashboard_Gestao_Operacional_Vanessa_Dutra.xlsx)
+- [Relatório Executivo de Desempenho Operacional](./relatorio_executivo_operacional.pdf)
+
+Projeto demonstrativo desenvolvido com dados simulados, voltado à gestão de operações, análise de desempenho e melhoria contínua.
+
 ### Gestão de desempenho aplicada à educação digital
 
 **Responsável:** Vanessa Dutra  
