@@ -82,14 +82,16 @@ A combinação desses indicadores sugere a necessidade de investigar possíveis 
 - Análise de desempenho
 - Melhoria contínua
 
-## 9. Entregáveis previstos
+## 9. Entregáveis do projeto
 
 - [x] Documentação inicial do projeto
-- [ ] Base de dados simulada
-- [ ] Planilha automatizada
-- [ ] Dashboard executivo
-- [ ] Plano de ação 5W2H detalhado
-- [ ] Relatório de análise gerencial
+- [x] Base de dados simulada
+- [x] Planilha automatizada
+- [x] Dashboard executivo em Excel
+- [x] Plano de ação 5W2H
+- [x] Análise executiva dos resultados
+- [ ] Prévia visual do dashboard
+- [ ] Relatório gerencial consolidado
 
 ## 10. Resultados esperados
 
@@ -101,6 +103,35 @@ A combinação desses indicadores sugere a necessidade de investigar possíveis 
 - Decisões fundamentadas em dados.
 
 ---
+## Dashboard executivo
+
+[Acessar a planilha automatizada em Excel](./Dashboard_Gestao_Operacional_Vanessa_Dutra.xlsx)
+
+O dashboard é composto por cinco abas integradas:
+
+- Dashboard executivo
+- Base operacional
+- Indicadores de desempenho
+- Produtividade das equipes
+- Plano de ação 5W2H
+
+## Análise executiva dos resultados
+
+A operação apresenta uma taxa de conclusão de 92%, com 230 demandas concluídas de um total de 250 recebidas.
+
+O cumprimento de SLA alcançou 93,91%, abaixo da meta de 95%.
+
+A taxa de retrabalho foi de 7,83%, superando a meta máxima de 5%.
+
+A equipe de revisão e qualidade apresenta o principal ponto de atenção, com produtividade de 85% e concentração de 50% dos registros de retrabalho.
+
+### Recomendação gerencial
+
+Priorizar a investigação dos gargalos na etapa de revisão e qualidade, avaliar a distribuição da carga de trabalho e implementar checklists padronizados de validação.
+
+Recomenda-se o acompanhamento semanal dos indicadores, utilizando o ciclo PDCA para avaliar a efetividade das ações propostas.
+
+Todos os resultados são provenientes de dados simulados.
 
 ## Autoria
 
